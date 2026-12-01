@@ -8,26 +8,39 @@ Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Connect WooCommerce to Vefri — sync orders, customers, and return requests.
+Connect WooCommerce to Vefri. Sync orders, customers, and return requests for evidence-backed refunds.
 
 == Description ==
 
-Vefri Connect links your WooCommerce store to the [Vefri](https://vefri.io) platform so you can:
+[Vefri](https://vefri.io) helps D2C brands stop return fraud with delivery and return video evidence. **Vefri Connect** links your WooCommerce store to Vefri so ops can work from one place.
 
-* Push **orders** on create/update
-* Push **customers** on create/update
-* Collect **return requests** from My Account (and the WooCommerce admin returns screen) and sync status changes
+**What you get**
 
-A free Vefri account is required for cloud sync. On Connect, the plugin creates WooCommerce REST API keys (read/write), registers store webhooks, and performs a handshake with the Vefri API. Local return requests can still be created in WordPress when the API is temporarily unavailable; outbound sync resumes once the handshake succeeds.
+* Sync **orders** when they are created or updated
+* Sync **customers** when they are created or updated
+* Collect **return requests** from My Account and the WooCommerce admin returns screen, then sync status changes to Vefri
+* Keep refund decisions with your team in the Vefri dashboard, with optional evidence workflows
 
-This plugin does not artificially disable its built-in return tools behind a paid unlock. Cloud features run on Vefri’s service after you connect.
+**How Connect works**
+
+A free Vefri account is required for cloud sync. When you click Connect, the plugin creates WooCommerce REST API keys (read/write), registers store webhooks, and completes a handshake with the Vefri API. If the API is briefly unavailable, local return requests still work in WordPress; outbound sync resumes once the handshake succeeds.
+
+This plugin does not lock built-in return tools behind a paid unlock. Cloud sync runs on Vefri’s service after you connect.
+
+**Requirements**
+
+* WordPress 6.2 or higher
+* WooCommerce (must be active before you activate this plugin)
+* PHP 7.4 or higher
+* A Vefri account at https://vefri.io
 
 == Installation ==
 
-1. Upload the `vefri-connect` folder to `/wp-content/plugins/` (archive root must contain `vefri-connect.php`), or install via Plugins → Add New → Upload Plugin.
-2. Activate the plugin through the Plugins menu (WooCommerce must already be active).
-3. Go to WooCommerce → Vefri Connect, enter your Vefri API URL if needed, then click Connect.
-4. Complete any pairing steps shown in your Vefri dashboard.
+1. In your WordPress admin, go to **Plugins → Add New**.
+2. Search for **Vefri Connect**, then click **Install Now** and **Activate**. (WooCommerce must already be active.)
+3. Go to **WooCommerce → Vefri Connect**.
+4. Sign in or create a free account at [vefri.io](https://vefri.io), then click **Connect** in the plugin settings. Leave the API URL as the default unless your Vefri team gave you a custom endpoint.
+5. Finish any pairing steps shown in your Vefri dashboard. Orders, customers, and return requests will start syncing.
 
 == Frequently Asked Questions ==
 
